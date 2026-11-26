@@ -2050,7 +2050,7 @@ button {
 
 .regional-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
   margin-top: 34px;
 }
@@ -3214,7 +3214,6 @@ button {
 
   .reason-grid,
   .past-speakers,
-  .regional-grid,
   .advisory-grid,
   .course-list-simple {
     grid-template-columns: 1fr 1fr;
